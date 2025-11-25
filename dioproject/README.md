@@ -1,6 +1,6 @@
 # dioproject
 
-A new Flutter project.
+Desafio do 1 app da formação de Flutter da DIO.me desenvolvido por @julio.c.dias
 
 ## Getting Started
 
